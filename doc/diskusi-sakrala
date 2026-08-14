@@ -1,0 +1,36 @@
+Spesifikasi Fitur Wedding Planner
+Rangkaian Acara
+Ada rencana rangkaian acara dari beberapa bulan sebelum pernikahan. Misal H-12 bulan, H-6 bulan, dan seterusnya. Bisa di-custom oleh user
+Ada kolom tanggal, penanggung jawab (pj), status (sudah/belum), skala prioritas, deskripsi
+
+Rencana Perjalanan Honeymoon
+Ada detail rencana perjalanan honeymoon berisi, tanggal, tujuan, pj, menggunakan apa, deskripsi
+
+Daftar Bawaan
+List barang-barang yang mau dibawa saat lamaran, seserahan, akad, resepsi, dan bulan madu
+Ada kolom pj juga dibutuhkan, harga jika harus disiapkan anggarannya, deadline ketersediaan
+
+Administrasi
+List dokumen yang diperlukan, misal untuk kebutuhan KUA
+
+Survey Tempat Acara
+List nama tempat, alamat, estimasi biaya, ketersediaan waktu, administrasi booking, dll
+
+Pilihan Vendor
+List vendor seperti mua, tenda, makanan, dan lainnya
+Ada informasi kontak yg bisa di hubungi
+
+Anggaran
+List kebutuhan gedung, tenda, menu makanan dan minuman, dengan estimasi harga, opsi vendor atau bikin sendiri, jumlah
+Daftar Tamu
+Nama, kontak, hubungan dengan pengantin
+Ada bagian detail akomodasi jika nanti perlu difasilitasi akomodasinya
+Ada bagian detail hadiah, jika perlu diberikan hadiah
+
+Pesta Pernikahan
+Susunan Acara berikut Pj nya
+Detail pakaian di setiap acara
+Nama petugas yang terlibat pada acara terkait
+
+Kontak
+List nama, kontak dari orang-orang penting, misal vendor, brides-groom, petugas KUA, RT, RW, dll
